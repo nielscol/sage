@@ -1,0 +1,394 @@
+{
+  "components": [
+    {
+      "comp_type": "NMOS",
+      "x": 240,
+      "y": -200,
+      "instance_name": "M1",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "NMOS",
+      "x": 440,
+      "y": -200,
+      "instance_name": "M2",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": true,
+      "value": "",
+      "mos_params": {
+        "model": "NM",
+        "width": "1",
+        "length": "1",
+        "multiplier": "1",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {
+        "model": true,
+        "width": true,
+        "length": true,
+        "multiplier": true,
+        "nf": false
+      }
+    },
+    {
+      "comp_type": "NMOS",
+      "x": 340,
+      "y": -340,
+      "instance_name": "M3",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 540,
+      "y": -200,
+      "instance_name": "VIN",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": true,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 140,
+      "y": -200,
+      "instance_name": "VIP",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 140,
+      "y": -400,
+      "instance_name": "VSS",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 140,
+      "y": -340,
+      "instance_name": "VBN",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "ISource",
+      "x": 240,
+      "y": -80,
+      "instance_name": "I1",
+      "rotation": 0,
+      "flip_v": true,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "ISource",
+      "x": 440,
+      "y": -80,
+      "instance_name": "I2",
+      "rotation": 0,
+      "flip_v": true,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 140,
+      "y": -20,
+      "instance_name": "VDD",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 260,
+      "y": -140,
+      "instance_name": "VON",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "output",
+      "param_display": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 460,
+      "y": -140,
+      "instance_name": "VOP",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "output",
+      "param_display": {}
+    }
+  ],
+  "wires": [
+    {
+      "x1": 240.0,
+      "y1": -270.0,
+      "x2": 440.0,
+      "y2": -270.0,
+      "net_name": "VTAIL",
+      "net_name_manual": true
+    },
+    {
+      "x1": 440,
+      "y1": -260,
+      "x2": 440,
+      "y2": -240,
+      "net_name": "VTAIL",
+      "net_name_manual": false
+    },
+    {
+      "x1": 340,
+      "y1": -300,
+      "x2": 340.0,
+      "y2": -270.0,
+      "net_name": "VTAIL",
+      "net_name_manual": false
+    },
+    {
+      "x1": 340,
+      "y1": -400,
+      "x2": 340,
+      "y2": -380,
+      "net_name": "VSS",
+      "net_name_manual": false
+    },
+    {
+      "x1": 540,
+      "y1": -200,
+      "x2": 480,
+      "y2": -200,
+      "net_name": "VIN",
+      "net_name_manual": false
+    },
+    {
+      "x1": 140,
+      "y1": -200,
+      "x2": 200,
+      "y2": -200,
+      "net_name": "VIP",
+      "net_name_manual": false
+    },
+    {
+      "x1": 140,
+      "y1": -400,
+      "x2": 340,
+      "y2": -400,
+      "net_name": "VSS",
+      "net_name_manual": false
+    },
+    {
+      "x1": 140,
+      "y1": -340,
+      "x2": 300,
+      "y2": -340,
+      "net_name": "VBN",
+      "net_name_manual": false
+    },
+    {
+      "x1": 240,
+      "y1": -120,
+      "x2": 240,
+      "y2": -160,
+      "net_name": "VON",
+      "net_name_manual": false
+    },
+    {
+      "x1": 440,
+      "y1": -120,
+      "x2": 440,
+      "y2": -160,
+      "net_name": "VOP",
+      "net_name_manual": false
+    },
+    {
+      "x1": 440,
+      "y1": -40,
+      "x2": 440,
+      "y2": -20,
+      "net_name": "VDD",
+      "net_name_manual": false
+    },
+    {
+      "x1": 240,
+      "y1": -20,
+      "x2": 240,
+      "y2": -40,
+      "net_name": "VDD",
+      "net_name_manual": false
+    },
+    {
+      "x1": 260,
+      "y1": -140,
+      "x2": 240,
+      "y2": -140,
+      "net_name": "VON",
+      "net_name_manual": false
+    },
+    {
+      "x1": 460,
+      "y1": -140,
+      "x2": 440,
+      "y2": -140,
+      "net_name": "VOP",
+      "net_name_manual": false
+    },
+    {
+      "x1": 140,
+      "y1": -20,
+      "x2": 440,
+      "y2": -20,
+      "net_name": "VDD",
+      "net_name_manual": false
+    },
+    {
+      "x1": 240.0,
+      "y1": -210.0,
+      "x2": 440.0,
+      "y2": -210.0,
+      "net_name": "VSS",
+      "net_name_manual": true
+    },
+    {
+      "x1": 440,
+      "y1": -260,
+      "x2": 440,
+      "y2": -270.0,
+      "net_name": "VTAIL",
+      "net_name_manual": false
+    },
+    {
+      "x1": 240,
+      "y1": -240,
+      "x2": 240,
+      "y2": -270.0,
+      "net_name": "VTAIL",
+      "net_name_manual": false
+    },
+    {
+      "x1": 340.0,
+      "y1": -350.0,
+      "x2": 340.0,
+      "y2": -380.0,
+      "net_name": "VSS",
+      "net_name_manual": false
+    }
+  ],
+  "junctions": [],
+  "text_notes": []
+}

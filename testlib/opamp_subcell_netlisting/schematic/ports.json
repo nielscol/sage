@@ -1,0 +1,37 @@
+{
+  "VSS": {
+    "direction": "input",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "VBN": {
+    "direction": "input",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "VDD": {
+    "direction": "input",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "VOP": {
+    "direction": "output",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "VIP": {
+    "direction": "input",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "aaa": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "xxx": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  }
+}

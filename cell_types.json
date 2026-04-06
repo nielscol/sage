@@ -1,0 +1,26 @@
+{
+  "schematic": {
+    "app": "sch",
+    "default_primary_file": "schematic.json"
+  },
+  "symbol": {
+    "app": "symbol",
+    "default_primary_file": "symbol.json"
+  },
+  "netlist": {
+    "app": "netedit",
+    "default_primary_file": "netlist.json"
+  },
+  "layout": {
+    "app": "",
+    "default_primary_file": "layout.json"
+  },
+  "verilog": {
+    "app": "",
+    "default_primary_file": "verilog.v"
+  },
+  "spice": {
+    "app": "",
+    "default_primary_file": "netlist.sp"
+  }
+}

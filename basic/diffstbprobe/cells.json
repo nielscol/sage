@@ -1,0 +1,14 @@
+{
+  "views": {
+    "symbol": {
+      "type": "symbol",
+      "app": "symbol",
+      "primary_file": "symbol.json"
+    },
+    "schematic_stb": {
+      "type": "schematic",
+      "app": "sch",
+      "primary_file": "schematic.json"
+    }
+  }
+}

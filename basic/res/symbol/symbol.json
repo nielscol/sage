@@ -1,0 +1,108 @@
+{
+  "name": "res",
+  "prefix": "R",
+  "graphics": {
+    "lines": [
+      {
+        "points": [
+          [
+            0,
+            -40
+          ],
+          [
+            0,
+            -14
+          ],
+          [
+            8,
+            -10
+          ],
+          [
+            -8,
+            -6
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            -8,
+            6
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            40
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      }
+    ],
+    "circles": [],
+    "arcs": [],
+    "texts": [],
+    "rects": [],
+    "triangles": []
+  },
+  "ports": [
+    {
+      "name": "p",
+      "x": 0,
+      "y": 40,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "n",
+      "x": 0,
+      "y": -40,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    }
+  ],
+  "boundary": {
+    "x1": -8,
+    "y1": 40,
+    "x2": 8,
+    "y2": -40
+  },
+  "instance_label": {
+    "dx": 14,
+    "dy": 22,
+    "show": true
+  },
+  "property_anchor": {
+    "dx": 14,
+    "dy": 8
+  },
+  "cell_label": {
+    "dx": 12,
+    "dy": 12,
+    "show": false
+  },
+  "properties": {
+    "value": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": true
+    }
+  }
+}

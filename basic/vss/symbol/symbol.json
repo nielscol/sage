@@ -1,0 +1,83 @@
+{
+  "name": "vss",
+  "prefix": "X",
+  "graphics": {
+    "lines": [
+      {
+        "points": [
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            -10
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            -20.0,
+            -10.0
+          ],
+          [
+            20.0,
+            -10.0
+          ]
+        ],
+        "width": 3.0,
+        "smooth": false
+      }
+    ],
+    "circles": [],
+    "arcs": [],
+    "texts": [
+      {
+        "x": 0.0,
+        "y": -20.0,
+        "text": "VSS",
+        "font_size": 12,
+        "bold": true
+      }
+    ],
+    "rects": [],
+    "triangles": []
+  },
+  "ports": [
+    {
+      "name": "VSS",
+      "x": 0.0,
+      "y": 10.0,
+      "direction": "input",
+      "label_dx": 20.0,
+      "label_dy": 0.0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": true
+    }
+  ],
+  "boundary": {
+    "x1": -20.0,
+    "y1": -30,
+    "x2": 20.0,
+    "y2": 10
+  },
+  "instance_label": {
+    "dx": 19,
+    "dy": -20,
+    "show": false
+  },
+  "property_anchor": {
+    "dx": 19,
+    "dy": 0
+  },
+  "cell_label": {
+    "dx": 34,
+    "dy": -15,
+    "show": false
+  },
+  "properties": {}
+}

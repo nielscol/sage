@@ -1,0 +1,193 @@
+{
+  "name": "pmos",
+  "prefix": "M",
+  "graphics": {
+    "lines": [
+      {
+        "points": [
+          [
+            -26,
+            16
+          ],
+          [
+            -26,
+            -16
+          ]
+        ],
+        "width": 3,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            -40,
+            0
+          ],
+          [
+            -26,
+            0
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            0,
+            40
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            -20,
+            20
+          ],
+          [
+            -20,
+            -20
+          ],
+          [
+            0,
+            -20
+          ],
+          [
+            0,
+            -40
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      }
+    ],
+    "circles": [],
+    "arcs": [],
+    "texts": [],
+    "rects": [],
+    "triangles": [
+      {
+        "points": [
+          [
+            -8,
+            -18
+          ],
+          [
+            -8,
+            -22
+          ],
+          [
+            -16.0,
+            -20.0
+          ]
+        ],
+        "width": 2.0,
+        "filled": true
+      }
+    ]
+  },
+  "ports": [
+    {
+      "name": "D",
+      "x": 0,
+      "y": 40,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "G",
+      "x": -40,
+      "y": 0,
+      "direction": "input",
+      "label_dx": -2,
+      "label_dy": 12,
+      "label_anchor": "e",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "S",
+      "x": 0,
+      "y": -40,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "B",
+      "x": 0,
+      "y": -10,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": -8,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    }
+  ],
+  "boundary": {
+    "x1": -40,
+    "y1": 40,
+    "x2": 0,
+    "y2": -40
+  },
+  "instance_label": {
+    "dx": 10,
+    "dy": 26,
+    "show": true
+  },
+  "property_anchor": {
+    "dx": 10,
+    "dy": 2
+  },
+  "cell_label": {
+    "dx": 10,
+    "dy": 14,
+    "show": true
+  },
+  "properties": {
+    "model": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    },
+    "W": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    },
+    "L": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    },
+    "NF": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    },
+    "M": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    }
+  }
+}

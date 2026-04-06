@@ -1,0 +1,20 @@
+{
+  "VIN": {
+    "direction": "input"
+  },
+  "VIP": {
+    "direction": "input"
+  },
+  "VSS": {
+    "direction": "input"
+  },
+  "VBN": {
+    "direction": "input"
+  },
+  "VDD": {
+    "direction": "input"
+  },
+  "VOP": {
+    "direction": "output"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "name": "vccs",
+  "prefix": "G",
+  "graphics": {
+    "lines": [
+      {
+        "points": [
+          [
+            0,
+            40
+          ],
+          [
+            0,
+            30
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            0,
+            -30
+          ],
+          [
+            0,
+            -40
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            14.0
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            0,
+            30
+          ],
+          [
+            -14,
+            0
+          ],
+          [
+            0,
+            -30
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            0,
+            30
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      }
+    ],
+    "circles": [],
+    "arcs": [],
+    "texts": [],
+    "rects": [],
+    "triangles": [
+      {
+        "points": [
+          [
+            -2.0,
+            -4.0
+          ],
+          [
+            2.0,
+            -4.0
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "width": 2.0,
+        "filled": true
+      }
+    ]
+  },
+  "ports": [
+    {
+      "name": "p",
+      "x": 0.0,
+      "y": 40.0,
+      "direction": "inputOutput",
+      "label_dx": 10.0,
+      "label_dy": -0.0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "n",
+      "x": 0.0,
+      "y": -40.0,
+      "direction": "inputOutput",
+      "label_dx": 10.0,
+      "label_dy": 0.0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "vp",
+      "x": -20,
+      "y": 20,
+      "direction": "input",
+      "label_dx": 2,
+      "label_dy": 10,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "vn",
+      "x": -20,
+      "y": -20,
+      "direction": "input",
+      "label_dx": 2,
+      "label_dy": -8,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    }
+  ],
+  "boundary": {
+    "x1": -20,
+    "y1": -40,
+    "x2": 20,
+    "y2": 40.0
+  },
+  "instance_label": {
+    "dx": 24,
+    "dy": 22,
+    "show": true
+  },
+  "property_anchor": {
+    "dx": 24,
+    "dy": 8
+  },
+  "cell_label": {
+    "dx": 24,
+    "dy": 12,
+    "show": false
+  },
+  "properties": {
+    "gain": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    }
+  }
+}

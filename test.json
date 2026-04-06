@@ -1,0 +1,147 @@
+{
+  "components": [
+    {
+      "comp_type": "NMOS",
+      "x": 440,
+      "y": -300,
+      "instance_name": "M1",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input"
+    },
+    {
+      "comp_type": "Port",
+      "x": 300,
+      "y": -240,
+      "instance_name": "PORT1",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input"
+    },
+    {
+      "comp_type": "Port",
+      "x": 600,
+      "y": -400,
+      "instance_name": "PORT2",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "output"
+    },
+    {
+      "comp_type": "Resistor",
+      "x": 900,
+      "y": -360,
+      "instance_name": "R1",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input"
+    }
+  ],
+  "wires": [
+    {
+      "x1": 300,
+      "y1": -240,
+      "x2": 440,
+      "y2": -240,
+      "net_name": ""
+    },
+    {
+      "x1": 440,
+      "y1": -240,
+      "x2": 440,
+      "y2": -260,
+      "net_name": ""
+    },
+    {
+      "x1": 400,
+      "y1": -300,
+      "x2": 360,
+      "y2": -300,
+      "net_name": ""
+    },
+    {
+      "x1": 360,
+      "y1": -300,
+      "x2": 360,
+      "y2": -240,
+      "net_name": ""
+    },
+    {
+      "x1": 460,
+      "y1": -300,
+      "x2": 500,
+      "y2": -300,
+      "net_name": ""
+    },
+    {
+      "x1": 500,
+      "y1": -300,
+      "x2": 500,
+      "y2": -400,
+      "net_name": ""
+    },
+    {
+      "x1": 500,
+      "y1": -400,
+      "x2": 600,
+      "y2": -400,
+      "net_name": ""
+    },
+    {
+      "x1": 500,
+      "y1": -400,
+      "x2": 440,
+      "y2": -400,
+      "net_name": ""
+    },
+    {
+      "x1": 440,
+      "y1": -400,
+      "x2": 440,
+      "y2": -340,
+      "net_name": ""
+    }
+  ],
+  "junctions": [
+    {
+      "x": 500,
+      "y": -400
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "analog": [
+    "voltage",
+    "current",
+    "resistance",
+    "inductance",
+    "capacitance"
+  ],
+  "digital": [
+    "data",
+    "clock",
+    "reset",
+    "enable",
+    "control"
+  ],
+  "supply": [
+    "analog",
+    "digital"
+  ],
+  "ground": [
+    "analog",
+    "digital",
+    "substrate",
+    "shield"
+  ],
+  "reference": [
+    "current",
+    "voltage",
+    "resistance",
+    "inductance",
+    "capacitance"
+  ]
+}

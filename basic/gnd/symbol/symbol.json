@@ -1,0 +1,80 @@
+{
+  "name": "gnd",
+  "prefix": "X",
+  "graphics": {
+    "lines": [
+      {
+        "points": [
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      }
+    ],
+    "circles": [],
+    "arcs": [],
+    "texts": [],
+    "rects": [],
+    "triangles": [
+      {
+        "points": [
+          [
+            -10.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0
+          ],
+          [
+            0.0,
+            -15.0
+          ]
+        ],
+        "width": 3.0,
+        "filled": false
+      }
+    ]
+  },
+  "ports": [
+    {
+      "name": "GND",
+      "x": 0.0,
+      "y": 20.0,
+      "direction": "input",
+      "label_dx": 20.0,
+      "label_dy": 0.0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": true
+    }
+  ],
+  "boundary": {
+    "x1": -20.0,
+    "y1": -20,
+    "x2": 20.0,
+    "y2": 20
+  },
+  "instance_label": {
+    "dx": 19,
+    "dy": -5,
+    "show": false
+  },
+  "property_anchor": {
+    "dx": 19,
+    "dy": 10
+  },
+  "cell_label": {
+    "dx": 34,
+    "dy": -5,
+    "show": false
+  },
+  "properties": {}
+}

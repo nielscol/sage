@@ -1,0 +1,130 @@
+{
+  "name": "diode",
+  "prefix": "D",
+  "graphics": {
+    "lines": [
+      {
+        "points": [
+          [
+            0,
+            40
+          ],
+          [
+            0,
+            12
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            0,
+            -12
+          ],
+          [
+            0,
+            -40
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            -12,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            0,
+            -12
+          ],
+          [
+            -12,
+            12
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            -12,
+            -12
+          ],
+          [
+            12,
+            -12
+          ]
+        ],
+        "width": 3,
+        "smooth": false
+      }
+    ],
+    "circles": [],
+    "arcs": [],
+    "texts": [],
+    "rects": [],
+    "triangles": []
+  },
+  "ports": [
+    {
+      "name": "A",
+      "x": 0,
+      "y": 40,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "K",
+      "x": 0,
+      "y": -40,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    }
+  ],
+  "boundary": {
+    "x1": -12,
+    "y1": 40,
+    "x2": 12,
+    "y2": -40
+  },
+  "instance_label": {
+    "dx": 18,
+    "dy": 22,
+    "show": true
+  },
+  "property_anchor": {
+    "dx": 18,
+    "dy": 2
+  },
+  "cell_label": {
+    "dx": 18,
+    "dy": 12,
+    "show": false
+  },
+  "properties": {
+    "model": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    }
+  }
+}

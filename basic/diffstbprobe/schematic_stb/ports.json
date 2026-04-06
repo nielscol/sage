@@ -1,0 +1,22 @@
+{
+  "vip": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "vin": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "vop": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "von": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "name": "NMOS",
+  "prefix": "M",
+  "graphics": {
+    "lines": [
+      {
+        "points": [
+          [
+            -26,
+            16
+          ],
+          [
+            -26,
+            -16
+          ]
+        ],
+        "width": 3,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            -40,
+            0
+          ],
+          [
+            -26,
+            0
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            -12,
+            -24
+          ],
+          [
+            0,
+            -20
+          ],
+          [
+            -12,
+            -16
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            0,
+            40
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            -20,
+            20
+          ],
+          [
+            -20,
+            -20
+          ],
+          [
+            0,
+            -20
+          ],
+          [
+            0,
+            -40
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      }
+    ],
+    "circles": [],
+    "arcs": [],
+    "texts": [],
+    "rects": [],
+    "triangles": []
+  },
+  "ports": [
+    {
+      "name": "D",
+      "x": 0,
+      "y": 40,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "S",
+      "x": 0,
+      "y": -40,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "G",
+      "x": -40,
+      "y": 0,
+      "direction": "input",
+      "label_dx": -2,
+      "label_dy": 12,
+      "label_anchor": "e",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "B",
+      "x": 0,
+      "y": -10,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": -8,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    }
+  ],
+  "boundary": {
+    "x1": -40,
+    "y1": 40,
+    "x2": 0,
+    "y2": -40
+  },
+  "instance_label": {
+    "dx": 12,
+    "dy": 26,
+    "show": true
+  },
+  "property_anchor": {
+    "dx": 12,
+    "dy": 6
+  },
+  "cell_label": {
+    "dx": 12,
+    "dy": 16,
+    "show": true
+  },
+  "properties": {
+    "model": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    },
+    "width": {
+      "use_range": true,
+      "nom": "1",
+      "min": "0.6",
+      "max": "20",
+      "visible": false
+    },
+    "length": {
+      "use_range": true,
+      "nom": "1",
+      "min": "0.24",
+      "max": "10",
+      "visible": false
+    },
+    "nf": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    },
+    "multiplier": {
+      "use_range": false,
+      "nom": "",
+      "min": "",
+      "max": "",
+      "visible": false
+    }
+  }
+}

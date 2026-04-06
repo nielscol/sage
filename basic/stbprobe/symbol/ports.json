@@ -1,0 +1,8 @@
+{
+  "a": {
+    "direction": "inputOutput"
+  },
+  "b": {
+    "direction": "inputOutput"
+  }
+}

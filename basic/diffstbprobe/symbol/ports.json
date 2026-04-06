@@ -1,0 +1,14 @@
+{
+  "vip": {
+    "direction": "inputOutput"
+  },
+  "vin": {
+    "direction": "inputOutput"
+  },
+  "vop": {
+    "direction": "inputOutput"
+  },
+  "von": {
+    "direction": "inputOutput"
+  }
+}

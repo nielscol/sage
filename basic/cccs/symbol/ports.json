@@ -1,0 +1,14 @@
+{
+  "p": {
+    "direction": "inputOutput"
+  },
+  "n": {
+    "direction": "inputOutput"
+  },
+  "ip": {
+    "direction": "input"
+  },
+  "in": {
+    "direction": "input"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "G": {
+    "direction": "input",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "D": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "S": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "B": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  }
+}

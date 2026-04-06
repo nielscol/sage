@@ -1,0 +1,23 @@
+{
+  "VSS": {
+    "direction": "input"
+  },
+  "VBN": {
+    "direction": "input"
+  },
+  "VDD": {
+    "direction": "input"
+  },
+  "VIP": {
+    "direction": "input"
+  },
+  "VOP": {
+    "direction": "output"
+  },
+  "aaa": {
+    "direction": "inputOutput"
+  },
+  "xxx": {
+    "direction": "inputOutput"
+  }
+}

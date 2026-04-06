@@ -1,0 +1,563 @@
+{
+  "components": [
+    {
+      "comp_type": "Port",
+      "x": 200.0,
+      "y": -300.0,
+      "instance_name": "G",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": null,
+      "cell_name": null,
+      "view_name": null,
+      "lib_props": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 600.0,
+      "y": -200.0,
+      "instance_name": "D",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "inputOutput",
+      "param_display": {},
+      "lib_name": null,
+      "cell_name": null,
+      "view_name": null,
+      "lib_props": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 600.0,
+      "y": -400.0,
+      "instance_name": "S",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "inputOutput",
+      "param_display": {},
+      "lib_name": null,
+      "cell_name": null,
+      "view_name": null,
+      "lib_props": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 600.0,
+      "y": -500.0,
+      "instance_name": "B",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "inputOutput",
+      "param_display": {},
+      "lib_name": null,
+      "cell_name": null,
+      "view_name": null,
+      "lib_props": {}
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 320.0,
+      "y": -320.0,
+      "instance_name": "Gm",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "vccs",
+      "view_name": "symbol",
+      "lib_props": {
+        "gain": {
+          "value": "",
+          "visible": false
+        }
+      }
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 250.0,
+      "y": -350.0,
+      "instance_name": "Cgs",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "cap",
+      "view_name": "symbol",
+      "lib_props": {
+        "value": {
+          "value": "",
+          "visible": false
+        }
+      }
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 420.0,
+      "y": -320.0,
+      "instance_name": "Gmb",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "vccs",
+      "view_name": "symbol",
+      "lib_props": {
+        "gain": {
+          "value": "",
+          "visible": false
+        }
+      }
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 460.0,
+      "y": -450.0,
+      "instance_name": "Cbs",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "cap",
+      "view_name": "symbol",
+      "lib_props": {
+        "value": {
+          "value": "",
+          "visible": false
+        }
+      }
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 500.0,
+      "y": -300.0,
+      "instance_name": "Cds",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "cap",
+      "view_name": "symbol",
+      "lib_props": {
+        "value": {
+          "value": "",
+          "visible": false
+        }
+      }
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 560.0,
+      "y": -300.0,
+      "instance_name": "Rds",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "res",
+      "view_name": "symbol",
+      "lib_props": {
+        "value": {
+          "value": "",
+          "visible": true
+        }
+      }
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 250.0,
+      "y": -250.0,
+      "instance_name": "Cds",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "cap",
+      "view_name": "symbol",
+      "lib_props": {
+        "value": {
+          "value": "",
+          "visible": false
+        }
+      }
+    }
+  ],
+  "wires": [
+    {
+      "x1": 300.0,
+      "y1": -340.0,
+      "x2": 300.0,
+      "y2": -360.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 300.0,
+      "y1": -360.0,
+      "x2": 320.0,
+      "y2": -360.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 200.0,
+      "y1": -300.0,
+      "x2": 250.0,
+      "y2": -300.0,
+      "net_name": "G",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 250.0,
+      "y1": -300.0,
+      "x2": 300.0,
+      "y2": -300.0,
+      "net_name": "G",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 320.0,
+      "y1": -360.0,
+      "x2": 320.0,
+      "y2": -400.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 250.0,
+      "y1": -380.0,
+      "x2": 250.0,
+      "y2": -400.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 420.0,
+      "y1": -360.0,
+      "x2": 420.0,
+      "y2": -400.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 320.0,
+      "y1": -280.0,
+      "x2": 320.0,
+      "y2": -200.0,
+      "net_name": "D",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 420.0,
+      "y1": -280.0,
+      "x2": 420.0,
+      "y2": -200.0,
+      "net_name": "D",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 400.0,
+      "y1": -340.0,
+      "x2": 400.0,
+      "y2": -360.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 400.0,
+      "y1": -360.0,
+      "x2": 420.0,
+      "y2": -360.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 500.0,
+      "y1": -500.0,
+      "x2": 380.0,
+      "y2": -500.0,
+      "net_name": "B",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 380.0,
+      "y1": -500.0,
+      "x2": 380.0,
+      "y2": -300.0,
+      "net_name": "B",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 380.0,
+      "y1": -300.0,
+      "x2": 400.0,
+      "y2": -300.0,
+      "net_name": "B",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 460.0,
+      "y1": -410.0,
+      "x2": 460.0,
+      "y2": -400.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 460.0,
+      "y1": -490.0,
+      "x2": 460.0,
+      "y2": -500.0,
+      "net_name": "B",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 250.0,
+      "y1": -400.0,
+      "x2": 600.0,
+      "y2": -400.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 500.0,
+      "y1": -500.0,
+      "x2": 600.0,
+      "y2": -500.0,
+      "net_name": "B",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 500.0,
+      "y1": -260.0,
+      "x2": 500.0,
+      "y2": -200.0,
+      "net_name": "D",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 500.0,
+      "y1": -340.0,
+      "x2": 500.0,
+      "y2": -400.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 560.0,
+      "y1": -260.0,
+      "x2": 560.0,
+      "y2": -200.0,
+      "net_name": "D",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 560.0,
+      "y1": -340.0,
+      "x2": 560.0,
+      "y2": -400.0,
+      "net_name": "S",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 250.0,
+      "y1": -210.0,
+      "x2": 250.0,
+      "y2": -200.0,
+      "net_name": "D",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 250.0,
+      "y1": -290.0,
+      "x2": 250.0,
+      "y2": -300.0,
+      "net_name": "G",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 250.0,
+      "y1": -300.0,
+      "x2": 250.0,
+      "y2": -310.0,
+      "net_name": "G",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 250.0,
+      "y1": -200.0,
+      "x2": 600.0,
+      "y2": -200.0,
+      "net_name": "D",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    }
+  ],
+  "junctions": [
+    {
+      "x": 250.0,
+      "y": -300.0
+    }
+  ],
+  "text_notes": [],
+  "annotations": [],
+  "constraint_groups": {}
+}

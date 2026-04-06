@@ -1,0 +1,14 @@
+{
+  "D": {
+    "direction": "inputOutput"
+  },
+  "S": {
+    "direction": "inputOutput"
+  },
+  "G": {
+    "direction": "input"
+  },
+  "B": {
+    "direction": "inputOutput"
+  }
+}

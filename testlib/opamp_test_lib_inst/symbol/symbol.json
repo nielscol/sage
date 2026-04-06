@@ -1,0 +1,109 @@
+{
+  "name": "opamp",
+  "prefix": "X",
+  "graphics": {
+    "lines": [],
+    "circles": [],
+    "arcs": [],
+    "texts": [],
+    "rects": [
+      {
+        "x1": -70,
+        "y1": 70,
+        "x2": 70,
+        "y2": -50,
+        "width": 2
+      }
+    ],
+    "triangles": []
+  },
+  "ports": [
+    {
+      "name": "VIN",
+      "x": -70,
+      "y": 50,
+      "direction": "input",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "VIP",
+      "x": -70,
+      "y": 30,
+      "direction": "input",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "VSS",
+      "x": -70,
+      "y": 10,
+      "direction": "input",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "VBN",
+      "x": -70,
+      "y": -10,
+      "direction": "input",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "VDD",
+      "x": -70,
+      "y": -30,
+      "direction": "input",
+      "label_dx": 10,
+      "label_dy": 0,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "VOP",
+      "x": 70,
+      "y": 50,
+      "direction": "output",
+      "label_dx": -10,
+      "label_dy": 0,
+      "label_anchor": "e",
+      "label_angle": 0,
+      "global_net": false
+    }
+  ],
+  "boundary": {
+    "x1": -70,
+    "y1": 70,
+    "x2": 70,
+    "y2": -50
+  },
+  "instance_label": {
+    "dx": -60,
+    "dy": 90,
+    "show": true
+  },
+  "property_anchor": {
+    "dx": 0,
+    "dy": 0
+  },
+  "cell_label": {
+    "dx": -60,
+    "dy": 80,
+    "show": true
+  },
+  "properties": {}
+}

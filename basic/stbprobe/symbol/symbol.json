@@ -1,0 +1,149 @@
+{
+  "name": "stbprobe",
+  "prefix": "I",
+  "graphics": {
+    "lines": [
+      {
+        "points": [
+          [
+            -10,
+            -20
+          ],
+          [
+            -10,
+            0
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            -19
+          ]
+        ],
+        "width": 2,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            -12.0,
+            6.0
+          ],
+          [
+            6.0,
+            6.0
+          ]
+        ],
+        "width": 1.5,
+        "smooth": false
+      },
+      {
+        "points": [
+          [
+            0.0,
+            18.0
+          ],
+          [
+            -10,
+            36
+          ]
+        ],
+        "width": 1.5,
+        "smooth": false
+      }
+    ],
+    "circles": [],
+    "arcs": [
+      {
+        "cx": 0.0,
+        "cy": -14.0,
+        "r": 32.0,
+        "start": 40.0,
+        "extent": 100.0
+      }
+    ],
+    "texts": [],
+    "rects": [
+      {
+        "x1": -30,
+        "y1": 0,
+        "x2": 30,
+        "y2": 44,
+        "width": 2
+      }
+    ],
+    "triangles": [
+      {
+        "points": [
+          [
+            6.0,
+            4.0
+          ],
+          [
+            6.0,
+            8.0
+          ],
+          [
+            12.0,
+            6.0
+          ]
+        ],
+        "width": 1.5,
+        "filled": true
+      }
+    ]
+  },
+  "ports": [
+    {
+      "name": "a",
+      "x": -10,
+      "y": -20,
+      "direction": "inputOutput",
+      "label_dx": -10,
+      "label_dy": 10,
+      "label_anchor": "e",
+      "label_angle": 0,
+      "global_net": false
+    },
+    {
+      "name": "b",
+      "x": 10,
+      "y": -20,
+      "direction": "inputOutput",
+      "label_dx": 10,
+      "label_dy": 10,
+      "label_anchor": "w",
+      "label_angle": 0,
+      "global_net": false
+    }
+  ],
+  "boundary": {
+    "x1": -30,
+    "y1": -20,
+    "x2": 30,
+    "y2": 44
+  },
+  "instance_label": {
+    "dx": 36,
+    "dy": 40,
+    "show": true
+  },
+  "property_anchor": {
+    "dx": 36,
+    "dy": 16
+  },
+  "cell_label": {
+    "dx": 36,
+    "dy": 28,
+    "show": true
+  },
+  "properties": {}
+}

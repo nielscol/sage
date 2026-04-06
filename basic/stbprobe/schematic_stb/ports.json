@@ -1,0 +1,12 @@
+{
+  "a": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  },
+  "b": {
+    "direction": "inputOutput",
+    "type": "analog",
+    "purpose": "voltage"
+  }
+}

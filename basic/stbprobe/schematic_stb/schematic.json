@@ -1,0 +1,199 @@
+{
+  "components": [
+    {
+      "comp_type": "LibInst",
+      "x": 380.0,
+      "y": -200.0,
+      "instance_name": "V1",
+      "rotation": 270,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "vdc",
+      "view_name": "symbol",
+      "lib_props": {
+        "vdc": {
+          "value": "",
+          "visible": false
+        },
+        "acmag": {
+          "value": "",
+          "visible": false
+        },
+        "acphase": {
+          "value": "",
+          "visible": false
+        }
+      }
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 300.0,
+      "y": -300.0,
+      "instance_name": "I1",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "idc",
+      "view_name": "symbol",
+      "lib_props": {
+        "idc": {
+          "value": "",
+          "visible": false
+        },
+        "acmag": {
+          "value": "",
+          "visible": false
+        },
+        "acphase": {
+          "value": "",
+          "visible": false
+        }
+      }
+    },
+    {
+      "comp_type": "Port",
+      "x": 200.0,
+      "y": -200.0,
+      "instance_name": "a",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": true,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "inputOutput",
+      "param_display": {},
+      "lib_name": null,
+      "cell_name": null,
+      "view_name": null,
+      "lib_props": {}
+    },
+    {
+      "comp_type": "Port",
+      "x": 500.0,
+      "y": -200.0,
+      "instance_name": "b",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "inputOutput",
+      "param_display": {},
+      "lib_name": null,
+      "cell_name": null,
+      "view_name": null,
+      "lib_props": {}
+    },
+    {
+      "comp_type": "LibInst",
+      "x": 300.0,
+      "y": -400.0,
+      "instance_name": "X1",
+      "rotation": 0,
+      "flip_v": false,
+      "flip_h": false,
+      "value": "",
+      "mos_params": {
+        "model": "",
+        "width": "",
+        "length": "",
+        "multiplier": "",
+        "nf": ""
+      },
+      "port_direction": "input",
+      "param_display": {},
+      "lib_name": "basic",
+      "cell_name": "gnd",
+      "view_name": "symbol",
+      "lib_props": {}
+    }
+  ],
+  "wires": [
+    {
+      "x1": 340.0,
+      "y1": -200.0,
+      "x2": 200.0,
+      "y2": -200.0,
+      "net_name": "a",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 300.0,
+      "y1": -260.0,
+      "x2": 300.0,
+      "y2": -200.0,
+      "net_name": "a",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 300.0,
+      "y1": -340.0,
+      "x2": 300.0,
+      "y2": -380.0,
+      "net_name": "",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    },
+    {
+      "x1": 420.0,
+      "y1": -200.0,
+      "x2": 500.0,
+      "y2": -200.0,
+      "net_name": "",
+      "net_name_manual": false,
+      "label_dx": null,
+      "label_dy": null
+    }
+  ],
+  "junctions": [],
+  "text_notes": [
+    {
+      "x": 200.0,
+      "y": -150.0,
+      "text": "Voltage/current probe for Tian's method",
+      "font_size": 12,
+      "font_bold": true
+    }
+  ],
+  "annotations": [],
+  "constraint_groups": {}
+}
